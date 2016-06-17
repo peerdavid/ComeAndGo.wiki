@@ -56,6 +56,6 @@ The following settings are needed to deploy to production:
 
 ***
 # Author
-Waldhart Sebastian @csar8386 <br>
-Peer David @csar8228
+Waldhart Sebastian <br>
+Peer David
 
