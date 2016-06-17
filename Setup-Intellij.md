@@ -41,7 +41,7 @@ Restart the IDE and go to *File*  -> *Settings*  -> *Other Settings*  -> *Checks
 As description fill in `Coding Conventions` and set the CodingConventions.xml file from our project folder: `YOUR_PROJECT_FOLDER/implementation/CodingConventions.xml`  
 Mark the new configuration as active afterwards.
 
-![checkstyle](/uploads/6e63852aaf9f51a6175dea4efceab82d/checkstyle.png)
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/checkstyle.png]]
      
 ## 3. Setup Code Style
 go to *File*  -> *Settings*  -> *Editor*  -> *Code Style*  and click on `Manage...`.
@@ -49,10 +49,10 @@ Click on `Import` and choose from *CheckStyle Configuration*. Use the same .xml 
 
 ## 4. Deployment
 The following settings are needed to deploy to development:
-![PublishDevelopment](/uploads/41c80a5fa9334ea13689651525f8cfc4/PublishDevelopment.png)
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/PublishDevelopment.png]]
 
 The following settings are needed to deploy to production:
-![PublishProduction](/uploads/06815cd96f46ecc351cc9a7f89cc80d0/PublishProduction.png)
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/PublishProduction.png]]
 
 ***
 # Author
