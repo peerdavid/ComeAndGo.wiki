@@ -13,18 +13,21 @@ The system will be developed by 6 students during the "SEPM" lecture and will be
 
 # Stakeholder
 This section contains all stakeholders, which are important for Come & Go 
-![Stakeholder](/uploads/adcafc94039f97154089212f4d48d490/Stakeholder.jpg)
+
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/Stakeholder.jpg]]
 <br><br>
 
 # UseCases
 Contains the use cases and who interacts with this use cases. <br>
 All important use cases and sub-steps of those are contained in the [Scenarios](#scenarios).
-![UseCases](/uploads/732fa940ca2f707d4387009f4716d02f/UseCases.jpg)
+
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/UseCases.jpg]]
 <br><br>
 
 # Professional Classes
 To show who interacts how... 
-![Professional_Classes](/uploads/eb8140f6554232a71d14770ace9de6db/Professional_Classes.jpg)
+
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/Professional_Classes.jpg]]
 <br><br>
 
 # Scenarios
@@ -36,6 +39,7 @@ This are our architectural drivers:
 5. Stimulus - When does a scenario start
 6. Response - What is the expected response of a scenario
 7. Response Measure - How could we measure, if a scenario implementation was successufull
-![Scenarios](/uploads/f90d59f0187c839c7bf9f1335d3cc9ec/Scenarios.jpg)
+
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/Scenarios.jpg]]
 <br><br>
 
