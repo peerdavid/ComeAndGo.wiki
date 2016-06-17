@@ -9,7 +9,8 @@
 
 2. Go to [IntelliJ download page](https://www.jetbrains.com/idea/download/#section=linux) and download the ultimate version (community edition does not support play):
 
-![](/uploads/889362a9724b435d9e63f16527eb92e8/IntelliJDownload.png)
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/IntelliJDownload.png|alt=IntelliJ Download]]
+
 ***
     
 ## Setup Intellij
