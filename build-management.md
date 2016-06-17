@@ -19,8 +19,3 @@ resolvers += "scalaz-bintray" at "http://dl.bintray.com/scalaz/releases"
 
 # Buildmanagement diagram
 ![Technology_dt](/uploads/b738e9ca08bd3cd634e37df9033f5801/Technology_dt.jpg)
-
-
-***
-# Author
-Peer David @csar8228  
