@@ -102,7 +102,3 @@ private float _randomNumber = 12.34;
 
 # Reference
 [Google Coding Conventions](https://google.github.io/styleguide/javaguide.html)
-
-***
-# Author
-Peer David @csar8228  
