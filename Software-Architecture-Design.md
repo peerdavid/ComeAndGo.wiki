@@ -48,7 +48,7 @@ This layer is NOT responsible for:
 1. Validation
 2. Any business logic
 <br><br>
-[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/tirol.comeandgo.frontend_RT.jpg]]
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/tirol.comeandgo.frontend%40RT.jpg]]
 
 <br><br>
 
@@ -68,7 +68,7 @@ This layer is NOT responsible for:
 
 Important note for developer: Every component, which offers an external interface MUST hide all other classes behind a facade.
 <br><br>
-[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/tirol.comeandgo.business_RT.jpg]]
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/tirol.comeandgo.business%40RT.jpg]]
 <br><br>
 
 ## tirol.comeandgo.infrastructure@RT
@@ -82,25 +82,25 @@ This layer is NOT responsible for:
 1. Transaction Handling
 2. Exception Handling
 <br><br>
-![tirol.comeandgo.infrastructure_RT][[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/tirol.comeandgo.infrastructure_RT.jpg]]
+![tirol.comeandgo.infrastructure_RT][[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/tirol.comeandgo.infrastructure%40RT.jpg]]
 <br><br>
 
 # Deployment@DT
 This diagram shows, how the application is deployed onto servers. This flow will be triggered after every git push. 
 <br><br>
-[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/Deployment_DT.jpg]]
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/Deployment%40DT.jpg]]
 <br><br>
 
 # Technologies@RT
 This diagram shows technologies, which will be used by Come & Go at runtime.
 <br><br>
-[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/Technologies_RT.jpg]]
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/Technologies%40RT.jpg]]
 <br><br>
 
 # Technologies@DT
 This diagram shows all techologies, which are used @DevTime (for example from architects, developers etc.)
 <br><br>
-[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/Technologies_DT.jpg]]
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/Technologies%40DT.jpg]]
 <br><br>
 
 
