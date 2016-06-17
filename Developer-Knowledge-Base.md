@@ -4,7 +4,7 @@
 ## [How to install and setup IntelliJ](setup-intellij)
 The first step you should do is, to install and configure our ide.
 
-## [Coding Conventions](conventions-coding)
+## [Coding Conventions](coding-conventions)
 Contains important coding conventions -> how to name functions, unit tests etc. 
 
 ## [Dockerize Play!](dockerize-play-framework-application)
