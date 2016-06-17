@@ -54,8 +54,3 @@ The following settings are needed to deploy to development:
 The following settings are needed to deploy to production:
 [[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/PublishProduction.png]]
 
-***
-# Author
-Waldhart Sebastian <br>
-Peer David
-
