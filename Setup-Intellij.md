@@ -16,7 +16,7 @@
 ## Setup Intellij
 ## 1. Install Scala Plugin
 In Intellij, go to *File*  -> *Settings*  -> *Plugins*  -> *Browse Repositories*  and search for `Scala` and install the plugin.
-![](/uploads/f6efc770c28b5be23cb57fac140135e7/install_scala_plugin.png)
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/install_scala_plugin.png]]
     
 ## 2. Install Checkstyle Plugin
 The checkstyle plugin needs JDK 8, so we need to tell the IDE to run with JDK 8.
