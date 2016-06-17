@@ -27,7 +27,7 @@ Divider Color:      B6B6B6<br>
 Red Color from Logo: FF5252<br>
 
 ## Color Palette Sample:
-[[https://github.com/peerdavid/ComeAndGo/tree/master/documentation/palette.png]]
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/palette.png]]
 
 ## Coloring Schema:
 Buttons: Dark Primary Color
