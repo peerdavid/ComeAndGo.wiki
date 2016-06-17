@@ -27,7 +27,7 @@ All important use cases and sub-steps of those are contained in the [Scenarios](
 # Professional Classes
 To show who interacts how... 
 
-[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/Professional%40Classes.jpg]]
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/Professional_Classes.jpg]]
 <br><br>
 
 # Scenarios
