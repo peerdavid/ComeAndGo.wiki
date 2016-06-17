@@ -22,20 +22,20 @@ This is an overview diagram. It shows all other diagrams @ different timings:
 This diagram shows our domain objects (or models) -> those classes are also saved into our database. <br>
 <We decided not to create a ER Diagram, because we use an OR-Mapper and so a class diagram is better.
 <br><br>
-[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/Models_RT.jpg]]
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/Models%40RT.jpg]]
 <br><br>
 
 # Context@RT
 This diagram shows our system and all actors of the system.
 <br><br>
-[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/Context_RT.jpg]]
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/Context%40RT.jpg]]
 <br><br>
 
 # tirol.comeandgo@RT
 Here you can see the general architecture. The software is separated into 3 logical layers and one cross cutting layer.<br>
 The layers are described in detail in the following sections.
 <br><br>
-[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/tirol.comeandgo_RT.jpg]]
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/tirol.comeandgo%40RT.jpg]]
 <br><br>
 
 ## tirol.comeandgo.frontend@RT
