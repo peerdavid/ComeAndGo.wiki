@@ -40,11 +40,13 @@ The layers are described in detail in the following sections.
 
 ## tirol.comeandgo.frontend@RT
 This layer is responsible for:
+
 1. Data representation
 2. Client Side Validation (AND ONLY CLIENT SIDE)
 3. Convert user input to business layer objects
 
 This layer is NOT responsible for:
+
 1. Validation
 2. Any business logic
 <br><br>
@@ -56,6 +58,7 @@ This layer is NOT responsible for:
 This layer is encapsulated from every external system. So it is very easy, to write unit tests using mocks. 
 
 The Business layer is responsible for:
+
 1. Validate input of upper layer (at this time it is only the frontend layer, later it could be an app etc.)
 2. Control and execute the called use case
 3. Trigger infrastructure to save data
@@ -63,6 +66,7 @@ The Business layer is responsible for:
 5. Exception Handling - Doing exception handling and transaction handling is advantageous, because if an exception occurs, you can do different things: You always know the use case at this level and so you can decide to do a rollback and display an error, or to retry it 2 or 3 times etc. This could not be done in our Infrastructure layer, because it has no information about the current use case (and should not have this information).
 
 This layer is NOT responsible for:
+
 1. Save data into database
 2. Data representation
 
@@ -73,12 +77,14 @@ Important note for developer: Every component, which offers an external interfac
 
 ## tirol.comeandgo.infrastructure@RT
 This layer is responsible for:
+
 1. Create database schema if it does not exist
 2. Migrate database schema if version is too old for our domain
 3. Insert initial data (default admin)
 4. Create, Read, Update and Delete methods for all domain models
 
 This layer is NOT responsible for:
+
 1. Transaction Handling
 2. Exception Handling
 <br><br>
