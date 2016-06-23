@@ -82,7 +82,7 @@ This layer is NOT responsible for:
 1. Transaction Handling
 2. Exception Handling
 <br><br>
-![tirol.comeandgo.infrastructure_RT][[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/tirol.comeandgo.infrastructure%40RT.jpg]]
+[[https://github.com/peerdavid/ComeAndGo/blob/master/documentation/tirol.comeandgo.infrastructure%40RT.jpg]]
 <br><br>
 
 # Deployment@DT
